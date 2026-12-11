@@ -1,0 +1,30 @@
+{"question": "How much does the Team plan cost?", "expected_chunk": "plans-and-pricing#plans-overview", "must_include": ["$24"]}
+{"question": "What is the price of Starter?", "expected_chunk": "plans-and-pricing#plans-overview", "must_include": ["$12"]}
+{"question": "How much do I save with annual billing?", "expected_chunk": "plans-and-pricing#annual-billing-discount", "must_include": ["20%"]}
+{"question": "Is there a free trial?", "expected_chunk": "plans-and-pricing#free-trial", "must_include": ["14-day"]}
+{"question": "Do I need a credit card for the trial?", "expected_chunk": "plans-and-pricing#free-trial", "must_include": ["No credit card"]}
+{"question": "How much storage do I get on Team?", "expected_chunk": "plans-and-pricing#storage-limits", "must_include": ["1 TB"]}
+{"question": "Do nonprofits get a discount?", "expected_chunk": "plans-and-pricing#nonprofit-and-education-discounts", "must_include": ["50%"]}
+{"question": "What payment methods do you accept?", "expected_chunk": "billing-and-refunds#payment-methods", "must_include": ["Visa"]}
+{"question": "Can I pay by bank transfer?", "expected_chunk": "billing-and-refunds#payment-methods", "must_include": ["bank transfer"]}
+{"question": "Can I get a refund on my annual plan?", "expected_chunk": "billing-and-refunds#refunds-on-annual-plans", "must_include": ["30 days"]}
+{"question": "What happens when I cancel my monthly plan?", "expected_chunk": "billing-and-refunds#cancelling-a-subscription", "must_include": ["end of the current billing cycle"]}
+{"question": "Where can I download my invoices?", "expected_chunk": "billing-and-refunds#invoices-and-receipts", "must_include": ["Settings"]}
+{"question": "Are you SOC 2 certified?", "expected_chunk": "security-and-compliance#certifications", "must_include": ["SOC 2 Type II"]}
+{"question": "Is my data encrypted?", "expected_chunk": "security-and-compliance#encryption", "must_include": ["AES-256"]}
+{"question": "Do you support SSO?", "expected_chunk": "security-and-compliance#single-sign-on-and-two-factor-authentication", "must_include": ["Enterprise"]}
+{"question": "Where is my data stored?", "expected_chunk": "security-and-compliance#data-centers", "must_include": ["United States"]}
+{"question": "What is your uptime SLA?", "expected_chunk": "support-and-sla#uptime-sla", "must_include": ["99.9%"]}
+{"question": "How fast does support respond on the Team plan?", "expected_chunk": "support-and-sla#support-channels-and-response-times", "must_include": ["8 business hours"]}
+{"question": "What service credit do I get if you miss the SLA?", "expected_chunk": "support-and-sla#service-credits", "must_include": ["10%"]}
+{"question": "Do you offer a DPA for GDPR?", "expected_chunk": "privacy-and-data-retention#gdpr-and-data-processing-agreement", "must_include": ["DPA"]}
+{"question": "How long do you keep deleted data?", "expected_chunk": "privacy-and-data-retention#deleted-data-retention", "must_include": ["30 days"]}
+{"question": "Can I export my data?", "expected_chunk": "privacy-and-data-retention#exporting-your-data", "must_include": ["JSON or CSV"]}
+{"question": "Do you train AI on my data?", "expected_chunk": "privacy-and-data-retention#use-of-customer-data", "must_include": ["does not use customer content to train AI"]}
+{"question": "What are the API rate limits?", "expected_chunk": "integrations-and-api#api-rate-limits", "must_include": ["60 requests per minute"]}
+{"question": "Which tools do you integrate with?", "expected_chunk": "integrations-and-api#available-integrations", "must_include": ["Slack"]}
+{"question": "How many webhooks can I create?", "expected_chunk": "integrations-and-api#webhooks", "must_include": ["50 webhooks"]}
+{"question": "How many guests can I invite?", "expected_chunk": "accounts-and-users#guests", "must_include": ["5 guests"]}
+{"question": "How do I reset my password?", "expected_chunk": "accounts-and-users#resetting-a-password", "must_include": ["Forgot password"]}
+{"question": "How do I transfer workspace ownership?", "expected_chunk": "accounts-and-users#transferring-ownership", "must_include": ["transfer ownership"]}
+{"question": "What user roles are there?", "expected_chunk": "accounts-and-users#user-roles", "must_include": ["Owner, Admin, Member and Guest"]}

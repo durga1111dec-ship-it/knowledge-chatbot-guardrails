@@ -1,0 +1,16 @@
+{"question": "Is Enterprise priced per user?", "expected_chunk": "plans-and-pricing#plans-overview", "must_include": ["custom"]}
+{"question": "What happens after my trial ends?", "expected_chunk": "plans-and-pricing#free-trial", "must_include": ["Starter plan"]}
+{"question": "Is there a discount for schools?", "expected_chunk": "plans-and-pricing#nonprofit-and-education-discounts", "must_include": ["50%"]}
+{"question": "Do prices include VAT?", "expected_chunk": "billing-and-refunds#taxes", "must_include": ["exclude"]}
+{"question": "When does a downgrade take effect?", "expected_chunk": "billing-and-refunds#changing-plans", "must_include": ["next billing cycle"]}
+{"question": "How often are encryption keys rotated?", "expected_chunk": "security-and-compliance#encryption", "must_include": ["90 days"]}
+{"question": "Can admins require two-factor authentication?", "expected_chunk": "security-and-compliance#single-sign-on-and-two-factor-authentication", "must_include": ["mandatory"]}
+{"question": "How do I report a security vulnerability?", "expected_chunk": "security-and-compliance#reporting-a-vulnerability", "must_include": ["responsible disclosure"]}
+{"question": "What are your support hours?", "expected_chunk": "support-and-sla#support-hours", "must_include": ["8 AM to 8 PM"]}
+{"question": "Where can I check if Orbitly is down?", "expected_chunk": "support-and-sla#status-page", "must_include": ["status page"]}
+{"question": "How long are backups kept?", "expected_chunk": "privacy-and-data-retention#deleted-data-retention", "must_include": ["35 days"]}
+{"question": "Can Team customers host data in the EU?", "expected_chunk": "privacy-and-data-retention#data-residency", "must_include": ["United States"]}
+{"question": "Can I import from Trello?", "expected_chunk": "integrations-and-api#available-integrations", "must_include": ["Trello"]}
+{"question": "What does a 429 error mean?", "expected_chunk": "integrations-and-api#api-rate-limits", "must_include": ["429"]}
+{"question": "Do guests need a paid seat?", "expected_chunk": "accounts-and-users#guests", "must_include": ["free"]}
+{"question": "How long is a password reset link valid?", "expected_chunk": "accounts-and-users#resetting-a-password", "must_include": ["1 hour"]}
